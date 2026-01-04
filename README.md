@@ -1,1 +1,1 @@
-"Start of journey"
+"Start of new journey"
